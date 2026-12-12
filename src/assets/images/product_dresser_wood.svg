@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 600" fill="none">
+  <rect width="600" height="600" fill="#F7F4F0"/>
+  <ellipse cx="300" cy="492" rx="185" ry="22" fill="#141416" fill-opacity="0.08"/>
+  <defs>
+    <linearGradient id="dresserOak" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#DFB890"/>
+      <stop offset="100%" stop-color="#B08054"/>
+    </linearGradient>
+  </defs>
+  <!-- Changing Pad on Top -->
+  <rect x="132" y="132" width="336" height="44" rx="18" fill="#FFFFFF" stroke="#DDD3C8" stroke-width="3"/>
+  <path d="M148 132H452" stroke="#F4CDD5" stroke-width="10" stroke-linecap="round"/>
+  <!-- Dresser Body -->
+  <rect x="115" y="176" width="370" height="270" rx="16" fill="#FFFFFF" stroke="#D5CBBF" stroke-width="3"/>
+  <rect x="110" y="168" width="380" height="22" rx="10" fill="url(#dresserOak)"/>
+  <!-- Four Drawers -->
+  <rect x="135" y="204" width="330" height="50" rx="10" fill="#FAF7F3" stroke="#E5DDD3" stroke-width="2"/>
+  <rect x="135" y="264" width="330" height="50" rx="10" fill="#FAF7F3" stroke="#E5DDD3" stroke-width="2"/>
+  <rect x="135" y="324" width="330" height="50" rx="10" fill="#FAF7F3" stroke="#E5DDD3" stroke-width="2"/>
+  <rect x="135" y="384" width="330" height="50" rx="10" fill="url(#dresserOak)"/>
+  <!-- Wooden Knobs -->
+  <circle cx="240" cy="229" r="7" fill="#8B5E38"/>
+  <circle cx="360" cy="229" r="7" fill="#8B5E38"/>
+  <circle cx="240" cy="289" r="7" fill="#8B5E38"/>
+  <circle cx="360" cy="289" r="7" fill="#8B5E38"/>
+  <circle cx="240" cy="349" r="7" fill="#8B5E38"/>
+  <circle cx="360" cy="349" r="7" fill="#8B5E38"/>
+  <rect x="275" y="406" width="50" height="7" rx="3.5" fill="#FFFFFF"/>
+  <!-- Angled Wooden Legs -->
+  <path d="M150 446L134 486M450 446L466 486" stroke="#8B5E38" stroke-width="16" stroke-linecap="round"/>
+</svg>

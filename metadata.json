@@ -1,0 +1,8 @@
+{
+  "name": "سیسمونی فرشته‌ها",
+  "description": "پیش‌نمایش فروشگاه اینترنتی سیسمونی فرشته‌ها—عرضه انواع لوازم سیسمونی ایرانی و خارجی",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

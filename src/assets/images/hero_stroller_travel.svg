@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" fill="none">
+  <defs>
+    <linearGradient id="strollerBg" x1="0" y1="0" x2="800" y2="500" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#F7F3EE"/>
+      <stop offset="100%" stop-color="#E8DFD5"/>
+    </linearGradient>
+    <linearGradient id="canopyGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#D7C3B2"/>
+      <stop offset="100%" stop-color="#B59982"/>
+    </linearGradient>
+    <linearGradient id="frameGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#3B3532"/>
+      <stop offset="100%" stop-color="#1E1A18"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="500" fill="url(#strollerBg)"/>
+  <ellipse cx="430" cy="442" rx="220" ry="26" fill="#141416" fill-opacity="0.1"/>
+  <!-- Soft Architectural Backdrop Arch -->
+  <path d="M230 430V210C230 110 315 45 430 45C545 45 630 110 630 210V430H230Z" fill="#FFFDFB" fill-opacity="0.72"/>
+  <!-- Stroller Frame -->
+  <path d="M275 110L348 258L302 385" stroke="url(#frameGrad)" stroke-width="14" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M348 258L525 258L565 390" stroke="url(#frameGrad)" stroke-width="14" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M326 322H525L505 362H345Z" fill="#8C7B6E"/>
+  <!-- Leatherette Handlebar -->
+  <path d="M250 96L282 118" stroke="#8C5A3C" stroke-width="20" stroke-linecap="round"/>
+  <!-- Bassinet / Seat Body -->
+  <path d="M330 210H542C554 210 562 222 556 234C542 266 510 286 456 286H376C344 286 324 260 330 210Z" fill="#F2E8DF" stroke="#C8B6A6" stroke-width="3"/>
+  <!-- Adjustable Canopy -->
+  <path d="M332 210C336 135 395 95 462 118C496 130 518 156 525 210H332Z" fill="url(#canopyGrad)"/>
+  <path d="M385 114L402 210M445 115L445 210" stroke="#9F826C" stroke-width="2.5" stroke-opacity="0.5"/>
+  <!-- Safety Bumper Bar -->
+  <path d="M495 190H560" stroke="#8C5A3C" stroke-width="10" stroke-linecap="round"/>
+  <!-- Rear Wheel -->
+  <circle cx="302" cy="392" r="46" fill="#1E1A18"/>
+  <circle cx="302" cy="392" r="30" fill="#F5F1EC"/>
+  <circle cx="302" cy="392" r="10" fill="#E11D2E"/>
+  <!-- Front Swivel Wheel -->
+  <circle cx="565" cy="398" r="36" fill="#1E1A18"/>
+  <circle cx="565" cy="398" r="22" fill="#F5F1EC"/>
+  <circle cx="565" cy="398" r="8" fill="#E11D2E"/>
+  <!-- Diaper Bag Beside Stroller -->
+  <rect x="612" y="295" width="96" height="118" rx="20" fill="#FFFFFF" stroke="#D5C8BA" stroke-width="3"/>
+  <path d="M636 295V278C636 266 646 258 660 258C674 258 684 266 684 278V295" stroke="#9A6B43" stroke-width="6" stroke-linecap="round"/>
+  <rect x="628" y="340" width="64" height="46" rx="10" fill="#F3ECE4"/>
+</svg>

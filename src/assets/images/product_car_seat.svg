@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 600" fill="none">
+  <rect width="600" height="600" fill="#F7F4F0"/>
+  <ellipse cx="300" cy="495" rx="165" ry="22" fill="#141416" fill-opacity="0.09"/>
+  <!-- ISOFIX Base -->
+  <rect x="172" y="422" width="262" height="54" rx="16" fill="#292524"/>
+  <rect x="196" y="400" width="214" height="32" rx="12" fill="#44403C"/>
+  <rect x="378" y="438" width="38" height="16" rx="6" fill="#0F766E"/>
+  <!-- Seat Shell -->
+  <path d="M188 128C188 102 210 86 244 86H332C368 86 388 108 388 138V298L442 326C456 334 456 364 434 380C406 400 356 412 288 412C222 412 184 378 184 326L188 128Z" fill="#3B3532"/>
+  <!-- Inner Soft Cushion -->
+  <path d="M214 134C214 116 228 106 254 106H320C346 106 362 120 362 142V292L414 316C422 320 422 344 406 356C382 374 338 386 286 386C236 386 210 358 210 318L214 134Z" fill="#E7DED4"/>
+  <!-- Newborn Headrest Insert -->
+  <rect x="234" y="122" width="108" height="82" rx="28" fill="#F9F6F2" stroke="#D3C8BC" stroke-width="3"/>
+  <!-- 5-Point Harness -->
+  <path d="M254 196L288 286M322 196L288 286" stroke="#141416" stroke-width="11" stroke-linecap="round"/>
+  <rect x="268" y="274" width="40" height="32" rx="10" fill="#E11D2E"/>
+  <circle cx="288" cy="290" r="7" fill="#FFFFFF"/>
+  <!-- Side Impact Cushion Accent -->
+  <rect x="164" y="180" width="26" height="96" rx="13" fill="#E11D2E" fill-opacity="0.85"/>
+</svg>

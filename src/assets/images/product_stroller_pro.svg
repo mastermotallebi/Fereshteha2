@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 600" fill="none">
+  <rect width="600" height="600" fill="#F7F4F0"/>
+  <ellipse cx="300" cy="492" rx="175" ry="22" fill="#141416" fill-opacity="0.09"/>
+  <defs>
+    <linearGradient id="strollerCanopy" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#DFC9B8"/>
+      <stop offset="100%" stop-color="#B99C85"/>
+    </linearGradient>
+  </defs>
+  <!-- Chassis -->
+  <path d="M162 126L234 278L188 430" stroke="#2B2624" stroke-width="14" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M234 278H418L452 436" stroke="#2B2624" stroke-width="14" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M214 352H416L396 394H232Z" fill="#8C7B6E"/>
+  <!-- Handlebar -->
+  <path d="M138 110L170 134" stroke="#8C5A3C" stroke-width="20" stroke-linecap="round"/>
+  <!-- Bassinet -->
+  <path d="M214 230H432C444 230 450 242 444 256C430 288 396 308 340 308H260C226 308 208 282 214 230Z" fill="#F3EAE1" stroke="#CBB9A8" stroke-width="3"/>
+  <!-- Canopy -->
+  <path d="M216 230C222 150 282 110 352 132C388 144 410 172 418 230H216Z" fill="url(#strollerCanopy)"/>
+  <path d="M270 128L288 230M332 128L332 230" stroke="#9F826C" stroke-width="2.5" stroke-opacity="0.45"/>
+  <!-- Bumper Bar -->
+  <path d="M388 210H454" stroke="#8C5A3C" stroke-width="10" stroke-linecap="round"/>
+  <!-- Wheels -->
+  <circle cx="188" cy="436" r="46" fill="#141416"/>
+  <circle cx="188" cy="436" r="29" fill="#F7F4F0"/>
+  <circle cx="188" cy="436" r="10" fill="#E11D2E"/>
+  <circle cx="452" cy="442" r="36" fill="#141416"/>
+  <circle cx="452" cy="442" r="21" fill="#F7F4F0"/>
+  <circle cx="452" cy="442" r="8" fill="#E11D2E"/>
+</svg>

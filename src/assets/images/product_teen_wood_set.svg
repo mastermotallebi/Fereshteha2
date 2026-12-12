@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 600" fill="none">
+  <rect width="600" height="600" fill="#F7F4F0"/>
+  <ellipse cx="300" cy="495" rx="220" ry="22" fill="#141416" fill-opacity="0.08"/>
+  <defs>
+    <linearGradient id="teenOak" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#D7B088"/>
+      <stop offset="100%" stop-color="#AD7E52"/>
+    </linearGradient>
+  </defs>
+  <!-- Wardrobe Left -->
+  <rect x="75" y="110" width="165" height="360" rx="14" fill="#FFFFFF" stroke="#D8CEC2" stroke-width="3"/>
+  <rect x="86" y="122" width="70" height="248" rx="8" fill="#F8F4EF" stroke="#E5DDD3" stroke-width="2"/>
+  <rect x="160" y="122" width="70" height="248" rx="8" fill="#F8F4EF" stroke="#E5DDD3" stroke-width="2"/>
+  <rect x="86" y="382" width="144" height="74" rx="8" fill="url(#teenOak)"/>
+  <rect x="140" y="232" width="5" height="36" rx="2.5" fill="#9A6B43"/>
+  <rect x="171" y="232" width="5" height="36" rx="2.5" fill="#9A6B43"/>
+  <rect x="138" y="415" width="40" height="7" rx="3.5" fill="#FFFFFF"/>
+  <!-- Teen Bed Right -->
+  <rect x="256" y="240" width="24" height="230" rx="10" fill="url(#teenOak)"/>
+  <rect x="498" y="320" width="22" height="150" rx="8" fill="url(#teenOak)"/>
+  <rect x="274" y="255" width="128" height="110" rx="12" fill="#FFFFFF" stroke="#DDD3C8" stroke-width="3"/>
+  <rect x="274" y="388" width="234" height="62" rx="10" fill="url(#teenOak)"/>
+  <!-- Mattress & Duvet -->
+  <rect x="278" y="344" width="222" height="44" rx="12" fill="#FFFFFF" stroke="#E2D9CE" stroke-width="2"/>
+  <path d="M348 344H490C496 344 500 349 500 355V388H348V344Z" fill="#DCEAE5"/>
+  <rect x="292" y="314" width="64" height="32" rx="12" fill="#F3ECE4" stroke="#DDD3C8" stroke-width="2"/>
+  <!-- Underbed Drawer -->
+  <rect x="292" y="400" width="198" height="38" rx="7" fill="#FAF7F3" stroke="#E3D9CE" stroke-width="2"/>
+  <rect x="372" y="416" width="38" height="6" rx="3" fill="#9A6B43"/>
+</svg>

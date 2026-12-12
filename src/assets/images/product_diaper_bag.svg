@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 600" fill="none">
+  <rect width="600" height="600" fill="#F7F4F0"/>
+  <ellipse cx="300" cy="488" rx="165" ry="22" fill="#141416" fill-opacity="0.08"/>
+  <!-- Top Handles -->
+  <path d="M236 168V130C236 106 262 90 300 90C338 90 364 106 364 130V168" stroke="#8C5A3C" stroke-width="14" stroke-linecap="round"/>
+  <!-- Backpack Body -->
+  <rect x="160" y="160" width="280" height="304" rx="46" fill="#E8DDD2" stroke="#CBBBA9" stroke-width="3"/>
+  <!-- Top Flap Zipper -->
+  <path d="M180 232H420" stroke="#9A8879" stroke-width="4" stroke-linecap="round"/>
+  <!-- Insulated Front Bottle Pocket -->
+  <rect x="194" y="268" width="212" height="162" rx="28" fill="#FFFFFF" stroke="#D5C8BA" stroke-width="3"/>
+  <rect x="218" y="294" width="164" height="10" rx="5" fill="#E11D2E"/>
+  <!-- Side Elastic Pockets -->
+  <rect x="142" y="290" width="24" height="122" rx="12" fill="#D8CABD"/>
+  <rect x="434" y="290" width="24" height="122" rx="12" fill="#D8CABD"/>
+  <!-- Stroller Straps / Tag -->
+  <circle cx="300" cy="364" r="22" fill="#F9F4EE" stroke="#E11D2E" stroke-width="3"/>
+  <path d="M300 374C293 369 290 364 290 360C290 357 293 354 296 354C298 354 299 355 300 357C301 355 302 354 304 354C307 354 310 357 310 360C310 364 307 369 300 374Z" fill="#E11D2E"/>
+</svg>

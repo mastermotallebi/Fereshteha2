@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 600" fill="none">
+  <rect width="600" height="600" fill="#F7F4F0"/>
+  <ellipse cx="300" cy="488" rx="185" ry="22" fill="#141416" fill-opacity="0.08"/>
+  <!-- Compact Steam Sterilizer Box (Back) -->
+  <rect x="284" y="176" width="212" height="270" rx="28" fill="#FFFFFF" stroke="#DDD3C8" stroke-width="3"/>
+  <path d="M284 226H496" stroke="#E8DFD5" stroke-width="3"/>
+  <rect x="334" y="150" width="112" height="26" rx="13" fill="#F1E8DF" stroke="#D7CBC0" stroke-width="3"/>
+  <circle cx="390" cy="390" r="20" fill="#F7E5E9" stroke="#E11D2E" stroke-width="3"/>
+  <circle cx="390" cy="390" r="7" fill="#E11D2E"/>
+  <!-- Large PPSU Baby Bottle (Left) -->
+  <g transform="translate(114, 150)">
+    <rect x="36" y="0" width="52" height="58" rx="26" fill="#F2C8A5"/>
+    <rect x="16" y="50" width="92" height="40" rx="16" fill="#FFFFFF" stroke="#D5C8BA" stroke-width="3"/>
+    <rect x="20" y="90" width="84" height="206" rx="28" fill="#FFF7EB" stroke="#DFD0BE" stroke-width="3"/>
+    <rect x="28" y="168" width="68" height="118" rx="20" fill="#FFFFFF"/>
+    <line x1="36" y1="130" x2="58" y2="130" stroke="#B7A99B" stroke-width="4" stroke-linecap="round"/>
+    <line x1="36" y1="164" x2="64" y2="164" stroke="#B7A99B" stroke-width="4" stroke-linecap="round"/>
+    <line x1="36" y1="198" x2="58" y2="198" stroke="#B7A99B" stroke-width="4" stroke-linecap="round"/>
+    <line x1="36" y1="232" x2="64" y2="232" stroke="#B7A99B" stroke-width="4" stroke-linecap="round"/>
+  </g>
+  <!-- Small Newborn Bottle (Center Front) -->
+  <g transform="translate(226, 236)">
+    <rect x="28" y="0" width="40" height="44" rx="20" fill="#F2C8A5"/>
+    <rect x="14" y="38" width="68" height="32" rx="14" fill="#E11D2E"/>
+    <rect x="16" y="70" width="64" height="142" rx="22" fill="#FFF8EE" stroke="#DFD0BE" stroke-width="3"/>
+    <rect x="24" y="128" width="48" height="76" rx="14" fill="#FFFFFF"/>
+  </g>
+</svg>

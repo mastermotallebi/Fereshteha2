@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 600" fill="none">
+  <rect width="600" height="600" fill="#F7F4F0"/>
+  <ellipse cx="300" cy="480" rx="195" ry="24" fill="#141416" fill-opacity="0.08"/>
+  <!-- Soft Quilted Baby Mattress & Bedding -->
+  <rect x="95" y="250" width="410" height="196" rx="28" fill="#FFFFFF" stroke="#DFD5CA" stroke-width="3"/>
+  <!-- Quilted Blanket -->
+  <path d="M95 316H505V418C505 433 493 446 478 446H122C107 446 95 433 95 418V316Z" fill="#F6D5DC" stroke="#E5B7C1" stroke-width="3"/>
+  <!-- Quilting Stitch Lines -->
+  <path d="M140 335V428M220 335V428M300 335V428M380 335V428M460 335V428" stroke="#FFFFFF" stroke-width="2.5" stroke-opacity="0.6" stroke-dasharray="6 6"/>
+  <path d="M115 380H485" stroke="#FFFFFF" stroke-width="2.5" stroke-opacity="0.6" stroke-dasharray="6 6"/>
+  <!-- Folded Top Edge -->
+  <rect x="95" y="294" width="410" height="32" rx="12" fill="#FFFDFB" stroke="#E5DCD2" stroke-width="2"/>
+  <!-- Cloud Pillow & Star Cushion -->
+  <path d="M148 258C148 232 170 214 195 218C210 194 248 197 258 223C278 224 292 240 288 262C285 274 272 280 256 280H170C156 280 148 271 148 258Z" fill="#FFFDFB" stroke="#DED4C8" stroke-width="3"/>
+  <circle cx="204" cy="246" r="4" fill="#3B3532"/>
+  <circle cx="236" cy="246" r="4" fill="#3B3532"/>
+  <path d="M214 256C218 260 224 260 228 256" stroke="#E11D2E" stroke-width="3" stroke-linecap="round"/>
+  <!-- Secondary Cushion -->
+  <rect x="330" y="212" width="128" height="72" rx="24" fill="#DCEAE5" stroke="#BED4CC" stroke-width="3"/>
+  <circle cx="394" cy="248" r="14" fill="#FFFFFF" fill-opacity="0.7"/>
+</svg>
